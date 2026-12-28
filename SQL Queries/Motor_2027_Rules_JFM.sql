@@ -1,6 +1,6 @@
 with dates as 
-			(select '2024-10-01' as min_date, 
-					'2027-01-01' as max_date),
+			(select '2027-01-01' as min_date, 
+					'2028-01-01' as max_date),
 spl_deals as
 (
 	select 
